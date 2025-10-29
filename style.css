@@ -1,0 +1,16 @@
+body {
+  background:#121212;
+  color:white;
+  font-family:sans-serif;
+  text-align:center;
+}
+ul { list-style:none; padding:0; }
+li {
+  background:#1DB954;
+  margin:8px auto;
+  padding:10px;
+  width:80%;
+  border-radius:8px;
+}
+li:hover { background:#1ed760; }
+audio { width:90%; margin-top:20px; }
